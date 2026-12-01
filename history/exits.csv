@@ -57,3 +57,6 @@ picked_on,ticker,exit_date,reason,stock_close,option_mid
 2026-11-24,TER,2026-11-24,stop,213.22,
 2026-11-24,LRCX,2026-11-25,stop,185.01,14.87
 2026-11-24,STX,2026-11-25,stop,472.33,28.17
+2026-11-18,ORLY,2026-12-01,momentum,92.65,
+2026-11-20,ORLY,2026-12-01,momentum,92.65,
+2026-11-23,ORLY,2026-12-01,momentum,92.65,
