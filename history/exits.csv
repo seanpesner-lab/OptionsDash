@@ -60,3 +60,5 @@ picked_on,ticker,exit_date,reason,stock_close,option_mid
 2026-11-18,ORLY,2026-12-01,momentum,92.65,
 2026-11-20,ORLY,2026-12-01,momentum,92.65,
 2026-11-23,ORLY,2026-12-01,momentum,92.65,
+2026-12-02,COIN,2026-12-03,stop,97.38,4.91
+2026-12-03,COIN,2026-12-03,stop,97.38,6.36
