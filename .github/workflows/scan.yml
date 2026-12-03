@@ -32,13 +32,10 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -49,7 +46,7 @@ jobs:
         run: echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
 
       # The earnings calendar is fetched once a day, not every 15 minutes.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: .cache
           key: earnings-${{ steps.day.outputs.day }}
@@ -165,9 +162,21 @@ jobs:
           fi
           python notify.py site/data/latest.json --options site/data/options.json --performance site/data/performance.json
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
+  # Publish in a separate job. When deploy-pages runs in the same job as the
+  # upload, GitHub's artifact list sometimes has not caught up yet and the
+  # deploy fails with "No artifacts named github-pages". A second job starts
+  # after the upload has settled. See actions/deploy-pages issue 451.
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
