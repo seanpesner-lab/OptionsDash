@@ -73,3 +73,6 @@ picked_on,ticker,exit_date,reason,stock_close,option_mid
 2026-12-04,SNDK,2026-12-07,stop,90.83,7.14
 2026-12-04,DDOG,2026-12-07,stop,174.64,
 2026-12-07,SNDK,2026-12-07,stop,90.83,
+2026-11-10,PCAR,2026-12-08,time,110.5,
+2026-11-10,SCHW,2026-12-08,time,94.17,
+2026-11-10,HSIC,2026-12-08,time,85.98,
