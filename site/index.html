@@ -843,14 +843,32 @@ table.otab td:first-child { font-weight: 400; }
     if (sells.length || watch.length || holding) {
       var box = el('div', 'banner'); box.append(el('b', '', 'Exit alerts'));
       var ul = el('ul', 'alert-list');
-      sells.forEach(function (p) {
-        var li = el('li'); li.append(el('b', 'neg', 'Sell ' + p.ticker), ' (picked ' + fmtShort(utc(p.picked_on)) + '): ' + (REASON[p.exit_reason] || 'exit') +
-          (p.stock_pct != null ? ' · stock ' + (p.stock_pct > 0 ? '+' : '') + fx(p.stock_pct, 1) + '%' : '') +
-          (p.option_pct != null ? ' · call ' + (p.option_pct > 0 ? '+' : '') + fx(p.option_pct, 0) + '%' : ''));
+      // One line per stock: picks of the same stock with the same signal are grouped.
+      function group(list, keyFn) {
+        var m = {}, order = [];
+        list.forEach(function (p) { var k = keyFn(p); if (!m[k]) { m[k] = []; order.push(k); } m[k].push(p); });
+        return order.map(function (k) { return m[k]; });
+      }
+      function span(vals, d, signed) {
+        vals = vals.filter(function (v) { return v != null; });
+        if (!vals.length) return null;
+        var f = function (v) { return (signed && v > 0 ? '+' : '') + fx(v, d); };
+        var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+        return fx(lo, d) === fx(hi, d) ? f(lo) : f(lo) + ' to ' + f(hi);
+      }
+      function picked(ps) {
+        var ds = ps.map(function (p) { return p.picked_on; }).sort();
+        return 'picked ' + ds.map(function (d) { return fmtShort(utc(d)); }).join(', ') + (ps.length > 1 ? ' (' + ps.length + ' picks)' : '');
+      }
+      group(sells, function (p) { return p.ticker + '|' + p.exit_reason; }).forEach(function (ps) {
+        var st = span(ps.map(function (p) { return p.stock_pct; }), 1, true), ca = span(ps.map(function (p) { return p.option_pct; }), 0, true);
+        var li = el('li'); li.append(el('b', 'neg', 'Sell ' + ps[0].ticker), ': ' + (REASON[ps[0].exit_reason] || 'exit') + ' · ' + picked(ps) +
+          (st ? ' · stock ' + st + '%' : '') + (ca ? ' · call ' + ca + '%' : ''));
         ul.append(li);
       });
-      watch.forEach(function (p) {
-        var li = el('li'); li.append(el('b', 'warn', 'Watch ' + p.ticker), ' (picked ' + fmtShort(utc(p.picked_on)) + '): RSI reached 70, now ' + fx(p.rsi_now, 1) + '. Sell on the first close where momentum fades.');
+      group(watch, function (p) { return p.ticker; }).forEach(function (ps) {
+        var li = el('li'); li.append(el('b', 'warn', 'Watch ' + ps[0].ticker), ': RSI reached 70, now ' + fx(ps[0].rsi_now, 1) +
+          '. Sell on the first close where momentum fades · ' + picked(ps));
         ul.append(li);
       });
       if (!sells.length && !watch.length) ul.append(el('li', '', 'No exit signals. Holding ' + holding + ' open pick' + (holding === 1 ? '' : 's') + '.'));

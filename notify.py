@@ -144,16 +144,43 @@ def exit_alerts(perf):
     return sell, watch, holding
 
 
+def _days(dates):
+    """'Nov 19' or 'Nov 19, 20, 24 and Dec 2' from ISO dates."""
+    ds = sorted(dt.date.fromisoformat(d) for d in dates)
+    parts, last_month = [], None
+    for d in ds:
+        parts.append(f"{d:%b} {d.day}" if d.month != last_month else str(d.day))
+        last_month = d.month
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def _span(vals, fmt):
+    vals = [v for v in vals if v is not None]
+    if not vals:
+        return None
+    lo, hi = min(vals), max(vals)
+    return fmt.format(lo) if round(lo, 1) == round(hi, 1) else f"{fmt.format(lo)} to {fmt.format(hi)}"
+
+
 def alert_lines(perf):
+    """One line per stock: picks of the same stock with the same signal are grouped."""
     sell, watch, holding = exit_alerts(perf)
+    groups = {}
+    for kind, items in (("SELL", sell), ("WATCH", watch)):
+        for p in items:
+            groups.setdefault((kind, p["ticker"], p.get("exit_reason") if kind == "SELL" else ""), []).append(p)
     out = []
-    for p in sell:
-        opt = f", call {p['option_pct']:+.0f}%" if p.get("option_pct") is not None else ""
-        stock = f"stock {p['stock_pct']:+.1f}%" if p.get("stock_pct") is not None else ""
-        out.append(f"SELL {p['ticker']} (picked {p['picked_on']}): {REASON.get(p.get('exit_reason'), 'exit')}. {stock}{opt}")
-    for p in watch:
-        out.append(f"WATCH {p['ticker']} (picked {p['picked_on']}): RSI reached 70 (now {p.get('rsi_now')}). "
-                   f"Sell on the first close where momentum fades. Stop {p.get('stop_price')}.")
+    for (kind, ticker, reason), ps in groups.items():
+        picked = f"picked {_days([p['picked_on'] for p in ps])}" + (f" ({len(ps)} picks)" if len(ps) > 1 else "")
+        if kind == "SELL":
+            stock = _span([p.get("stock_pct") for p in ps], "{:+.1f}%")
+            call = _span([p.get("option_pct") for p in ps], "{:+.0f}%")
+            moves = "; ".join(x for x in (f"Stock {stock}" if stock else "", f"call {call}" if call else "") if x)
+            out.append(f"SELL {ticker}: {REASON.get(reason, 'exit')}. {picked[0].upper() + picked[1:]}." + (f" {moves}." if moves else ""))
+        else:
+            stop = _span([p.get("stop_price") for p in ps], "{:.2f}")
+            out.append(f"WATCH {ticker}: RSI reached 70 (now {ps[0].get('rsi_now')}). Sell on the first close where momentum fades. "
+                       f"{picked[0].upper() + picked[1:]}; stop {stop}.")
     if not out and holding:
         out.append(f"No exit signals. Holding {holding} open pick{'s' if holding != 1 else ''}.")
     return out
