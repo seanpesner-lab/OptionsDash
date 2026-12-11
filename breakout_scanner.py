@@ -52,6 +52,7 @@ import sys
 import time
 from zoneinfo import ZoneInfo
 
+import numpy as np
 import pandas as pd
 
 SP500_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
@@ -89,6 +90,13 @@ def indicators(close, high=None, volume=None):
     if volume is not None:
         f["dollar_vol20"] = (close * volume).rolling(20).mean()
     return f
+
+
+def vol_rank(close):
+    """Percentile of the latest 20-day realized volatility within the last 252 days, or None."""
+    v = np.log(close).diff().rolling(20).std()
+    r = v.rolling(252, min_periods=120).rank(pct=True).iloc[-1]
+    return None if pd.isna(r) else round(float(r), 2)
 
 
 def evaluate(f):
@@ -140,6 +148,9 @@ def evaluate(f):
         "above_sma200": (None if pd.isna(r.sma200) else bool(r.close > r.sma200)),
         # Closed lower two days in a row: kept in the scan, but left out of the top 10 and the email.
         "down_2d": bool(f.close.iloc[-1] < f.close.iloc[-2] < f.close.iloc[-3]),
+        # Where today's 20-day volatility sits in the stock's past year (0 = calmest, 1 = most volatile).
+        # Calls are expensive when it is high; the top 10 skips stocks at 0.70 or above (backtest_improve.py).
+        "vol_rank": vol_rank(f.close),
     }
     if "dollar_vol20" in f:
         out["dollar_vol20_M"] = round(r.dollar_vol20 / 1e6)

@@ -7,7 +7,9 @@ Ranking (rule-based, from your own setups, not advice):
   Tier 2  Building    MOMENTUM TRIGGERED with the MACD histogram rising, or SQUEEZE
   Tier 3  Setting up  REVERSAL WATCH (oversold, selling fading), then MOMENTUM with histogram falling
   Within a tier, higher scanner score first. EARLY and AVOID are never included, and neither is
-  any stock that closed lower two days in a row.
+  any stock that closed lower two days in a row, whose 20-day volatility is in the top 30% of its
+  past year (calls too expensive), or that was already picked in the previous 10 trading days
+  (history/picks.csv). The last two came from backtest_improve.py and the first month of live picks.
   Earnings within 14 days are flagged, since implied volatility usually drops after the report.
 
 Environment
@@ -38,9 +40,17 @@ TIERS = {
 TIER_LABEL = {1: "Ready", 2: "Building", 3: "Setting up"}
 
 
+MAX_VOL_RANK = 0.70       # skip when 20-day volatility is in the top 30% of the stock's past year
+REPEAT_DAYS = 10          # skip stocks picked on any of the previous 10 pick days
+PICKS_CSV = os.path.join("history", "picks.csv")
+
+
 def tier(r):
     # Never recommend a call on a stock that has closed lower two days in a row.
     if r.get("down_2d"):
+        return None
+    # Nor when its volatility is unusually high for it: the calls cost too much (missing = not enough history).
+    if r.get("vol_rank") is None or r["vol_rank"] >= MAX_VOL_RANK:
         return None
     if r["setup"] == "MOMENTUM":
         return TIERS.get(("MOMENTUM", r["status"], bool(r.get("hist_rising"))))
@@ -72,8 +82,23 @@ def reason(r):
     return ""
 
 
-def top10(rows, n=10):
-    cands = [r for r in rows if tier(r)]
+def recent_picks(path=PICKS_CSV, days=REPEAT_DAYS, today=None):
+    """Tickers picked on the last `days` pick days before today (today's own picks don't count)."""
+    import csv
+    from zoneinfo import ZoneInfo
+    if not os.path.exists(path):
+        return set()
+    today = today or dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    with open(path, newline="", encoding="utf-8") as fh:
+        rows = [r for r in csv.DictReader(fh) if r.get("picked_on") and r["picked_on"] < today]
+    keep = set(sorted({r["picked_on"] for r in rows})[-days:])
+    return {r["ticker"] for r in rows if r["picked_on"] in keep}
+
+
+def top10(rows, n=10, exclude=None):
+    """The ranked picks. exclude: tickers to leave out; by default, the previous 10 pick days' picks."""
+    exclude = recent_picks() if exclude is None else exclude
+    cands = [r for r in rows if tier(r) and r["ticker"] not in exclude]
     cands.sort(key=lambda r: (tier(r), -(r.get("score") or 0)))
     return cands[:n]
 
@@ -164,7 +189,8 @@ def build(data, url, options=None, perf=None):
         lines.append("No stock fits a call setup today.")
     lines += ["", f"Dashboard: {url}", "",
               "Ranked by your scanner's rules: Ready (reversal triggered or turned), then Building (momentum, squeeze), "
-              "then Setting up (oversold watch). " + PLAN_TEXT + " "
+              "then Setting up (oversold watch). Skipped: stocks down two days in a row, unusually volatile stocks "
+              "(calls too expensive) and stocks already picked in the last 10 trading days. " + PLAN_TEXT + " "
               "Rule matches, not advice. Check the option chain, spread and earnings date before trading."]
     text = "\n".join(lines)
 
@@ -220,7 +246,7 @@ def build(data, url, options=None, perf=None):
   {banner}
   <table role="presentation" style="width:100%;border-collapse:collapse;background:#fff;border:1px solid #e3e8e5;border-radius:8px">{body}</table>
   <p style="margin:18px 0"><a href="{e(url)}" style="background:#0f766e;color:#fff;text-decoration:none;padding:9px 16px;border-radius:6px;font-size:14px;display:inline-block">Open the dashboard</a></p>
-  <p style="font-size:12px;color:#5b6a63;line-height:1.5">Ranked by your scanner's rules: <b>Ready</b> (reversal triggered or turned), then <b>Building</b> (momentum with rising MACD histogram, squeeze), then <b>Setting up</b> (oversold, selling fading). Higher score first within each group. {e(PLAN_TEXT)} These are rule matches, not advice. Check the option chain, bid-ask spread and earnings date before trading.</p>
+  <p style="font-size:12px;color:#5b6a63;line-height:1.5">Ranked by your scanner's rules: <b>Ready</b> (reversal triggered or turned), then <b>Building</b> (momentum with rising MACD histogram, squeeze), then <b>Setting up</b> (oversold, selling fading). Higher score first within each group. Skipped: stocks down two days in a row, stocks whose volatility is in the top 30% of their past year (calls too expensive), and stocks already picked in the last 10 trading days. {e(PLAN_TEXT)} These are rule matches, not advice. Check the option chain, bid-ask spread and earnings date before trading.</p>
 </div></body></html>"""
     return subject, text, html_doc
 
