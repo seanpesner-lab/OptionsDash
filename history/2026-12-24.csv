@@ -1,0 +1,159 @@
+ticker,bar_date,setup,status,score,close,rsi,rsi_min7,macd_hist,hist_rising,vs_sma20_pct,vs_sma50_pct,above_sma200,down_2d,vol_rank,dollar_vol20_M,sector,industry,sector_rank6,sector_rank1,sector_vs6_pct,sector_vs1_pct,industry_top_pct,industry_vs6_pct,next_earnings
+LYB,2026-12-24,REVERSAL,TRIGGERED,47.7,47.13,31.3,19.1,0.021,True,-7.1,-17.9,False,False,0.44,306,Materials,Specialty Chemicals,10,8,-8.5,-3.7,78.0,-11.5,2027-01-29
+CRM,2026-12-24,REVERSAL,TRIGGERED,47.4,156.67,27.4,21.1,0.067,True,-8.6,-22.0,False,False,0.09,1750,Information Technology,Application Software,6,2,-0.9,9.0,22.0,11.0,
+DOW,2026-12-24,REVERSAL,TRIGGERED,36.2,26.06,36.8,23.3,0.001,True,-4.6,-12.3,False,False,0.19,241,Materials,Commodity Chemicals,10,8,-8.5,-3.7,,,2027-02-04
+MTB,2026-12-24,REVERSAL,TRIGGERED,35.2,192.07,37.3,20.6,0.163,True,-2.8,-8.2,False,False,0.4,215,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-15
+RF,2026-12-24,REVERSAL,TRIGGERED,34.3,24.55,38.0,22.1,0.018,True,-2.9,-8.6,False,False,0.4,311,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-15
+APA,2026-12-24,REVERSAL,TRIGGERED,34.2,41.91,45.3,26.7,0.096,True,-2.2,-8.4,True,False,0.65,231,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,
+PNC,2026-12-24,REVERSAL,TRIGGERED,33.6,203.0,42.8,22.0,0.706,True,-1.2,-6.5,False,False,0.71,463,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-15
+KEY,2026-12-24,REVERSAL,TRIGGERED,32.4,18.17,39.2,23.7,0.034,True,-2.5,-8.4,False,False,0.69,304,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-19
+USB,2026-12-24,REVERSAL,TRIGGERED,32.3,53.56,42.2,23.1,0.105,True,-1.8,-6.7,False,False,0.69,465,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-15
+CFG,2026-12-24,REVERSAL,TRIGGERED,32.2,55.92,40.6,24.7,0.166,True,-2.1,-8.4,False,False,0.38,277,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-20
+MET,2026-12-24,REVERSAL,TRIGGERED,32.1,92.18,44.5,23.9,0.029,True,-2.1,-5.7,True,False,0.99,381,Financials,Life & Health Insurance,4,9,-0.1,-5.1,64.0,-7.6,2027-02-03
+FITB,2026-12-24,REVERSAL,TRIGGERED,31.5,47.27,41.5,23.8,0.123,True,-1.6,-7.1,False,False,0.29,339,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-19
+TFC,2026-12-24,REVERSAL,TRIGGERED,31.3,42.85,40.7,24.7,0.053,True,-2.5,-7.9,False,False,0.6,385,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-20
+UBER,2026-12-24,REVERSAL,TRIGGERED,28.9,61.67,44.6,26.7,0.261,True,-0.7,-5.9,False,False,0.04,1344,Industrials,Passenger Ground Transportation,8,4,-5.3,1.1,,,2027-02-03
+PRU,2026-12-24,REVERSAL,TRIGGERED,28.5,111.3,46.2,25.0,0.043,True,-1.5,-3.9,True,False,0.93,210,Financials,Life & Health Insurance,4,9,-0.1,-5.1,64.0,-7.6,2027-02-02
+EOG,2026-12-24,REVERSAL,TRIGGERED,28.4,147.72,52.8,26.1,0.659,True,1.3,-2.2,True,False,0.54,536,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,
+PFG,2026-12-24,REVERSAL,TRIGGERED,27.6,99.48,45.2,29.7,0.187,True,-1.9,-6.7,False,False,0.98,183,Financials,Life & Health Insurance,4,9,-0.1,-5.1,64.0,-7.6,2027-02-08
+EQT,2026-12-24,REVERSAL,TRIGGERED,26.7,48.75,47.4,28.7,0.035,True,-1.3,-4.9,False,False,0.7,428,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,2027-02-16
+FANG,2026-12-24,REVERSAL,TRIGGERED,26.4,174.95,48.5,29.2,0.517,True,-0.5,-4.8,False,False,0.42,354,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,
+HIG,2026-12-24,REVERSAL,TRIGGERED,25.9,129.28,47.5,25.0,0.02,True,-0.7,-2.9,False,False,0.62,223,Financials,Property & Casualty Insurance,4,9,-0.1,-5.1,42.0,1.5,2027-02-04
+L,2026-12-24,REVERSAL,TRIGGERED,25.0,106.36,48.1,24.6,0.088,True,-0.2,-2.5,False,False,0.54,135,Financials,Multi-line Insurance,4,9,-0.1,-5.1,,,2027-02-08
+AMP,2026-12-24,REVERSAL,TRIGGERED,24.0,484.98,50.8,27.2,1.302,True,0.5,-1.7,False,False,0.13,268,Financials,Asset Management & Custody Banks,4,9,-0.1,-5.1,50.0,-1.4,2027-02-04
+RJF,2026-12-24,REVERSAL,TRIGGERED,22.7,154.88,46.8,28.1,0.171,True,-0.8,-2.7,False,False,0.14,191,Financials,Investment Banking & Brokerage,4,9,-0.1,-5.1,84.0,-14.3,2027-01-27
+NTRS,2026-12-24,REVERSAL,TRIGGERED,22.5,156.54,42.4,30.3,0.07,True,-2.3,-5.7,False,False,0.79,174,Financials,Asset Management & Custody Banks,4,9,-0.1,-5.1,50.0,-1.4,2027-01-28
+AXP,2026-12-24,REVERSAL,TRIGGERED,21.3,306.66,50.6,29.6,0.619,True,0.4,-2.1,False,False,0.6,889,Financials,Consumer Finance,4,9,-0.1,-5.1,,,2027-01-29
+SNA,2026-12-24,REVERSAL,TRIGGERED,19.9,352.31,52.0,29.4,0.917,True,0.7,-1.1,False,False,0.39,142,Industrials,Industrial Machinery & Supplies & Components,8,4,-5.3,1.1,60.0,-5.9,2027-02-04
+APO,2026-12-24,REVERSAL,TRIGGERED,18.7,116.71,51.9,32.9,0.352,True,0.4,0.3,False,False,0.65,437,Financials,Asset Management & Custody Banks,4,9,-0.1,-5.1,50.0,-1.4,2027-02-08
+AIG,2026-12-24,REVERSAL,TRIGGERED,18.3,77.43,51.4,32.2,0.183,True,0.5,-2.2,True,False,0.48,265,Financials,Multi-line Insurance,4,9,-0.1,-5.1,,,2027-02-09
+CSX,2026-12-24,REVERSAL,TRIGGERED,18.2,49.51,50.8,31.3,0.014,True,-0.3,-1.4,True,False,0.4,526,Industrials,Rail Transportation,8,4,-5.3,1.1,,,2027-01-28
+ACGL,2026-12-24,REVERSAL,TRIGGERED,17.5,103.32,50.0,30.6,0.063,True,0.1,-1.6,True,False,0.4,232,Financials,Property & Casualty Insurance,4,9,-0.1,-5.1,42.0,1.5,2027-02-08
+UNP,2026-12-24,REVERSAL,TRIGGERED,16.4,290.1,51.2,32.4,0.126,True,-0.0,-1.1,True,False,0.23,846,Industrials,Rail Transportation,8,4,-5.3,1.1,,,2027-01-26
+AAPL,2026-12-24,REVERSAL,TRIGGERED,16.1,345.67,53.1,32.4,0.417,True,0.7,0.0,True,False,0.37,14784,Information Technology,"Technology Hardware, Storage & Peripherals",6,2,-0.9,9.0,38.0,2.4,2027-02-04
+WSM,2026-12-24,REVERSAL,TURNED,33.3,177.08,29.6,27.2,1.127,True,-5.3,-20.9,False,False,0.35,289,Consumer Discretionary,Homefurnishing Retail,7,10,-4.9,-5.1,,,
+COF,2026-12-24,REVERSAL,TURNED,33.1,171.88,40.3,19.1,0.871,True,-1.1,-8.3,False,False,0.16,807,Financials,Consumer Finance,4,9,-0.1,-5.1,,,2027-01-28
+FIS,2026-12-24,REVERSAL,TURNED,31.1,25.01,45.2,30.3,0.407,True,1.2,-13.5,False,False,0.52,255,Financials,Transaction & Payment Processing Services,4,9,-0.1,-5.1,16.0,12.7,
+SYF,2026-12-24,REVERSAL,TURNED,30.8,64.11,44.0,22.0,0.345,True,-0.4,-7.5,False,False,0.5,222,Financials,Consumer Finance,4,9,-0.1,-5.1,,,2027-01-26
+ADM,2026-12-24,REVERSAL,TURNED,29.7,61.89,34.0,23.5,0.236,True,-2.8,-10.7,False,False,0.0,243,Consumer Staples,Agricultural Products & Services,5,11,-0.3,-5.3,,,2027-02-02
+OXY,2026-12-24,REVERSAL,TURNED,28.4,52.54,48.3,25.1,0.342,True,0.4,-6.4,False,False,0.21,431,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,2027-02-17
+MSFT,2026-12-24,REVERSAL,TURNED,26.5,466.63,49.8,27.8,4.464,True,2.2,-5.8,True,False,0.77,12352,Information Technology,Systems Software,6,2,-0.9,9.0,10.0,21.2,2027-01-27
+HBAN,2026-12-24,REVERSAL,TURNED,26.0,13.59,45.9,26.5,0.087,True,-0.1,-7.1,False,False,0.87,418,Financials,Regional Banks,4,9,-0.1,-5.1,94.0,-23.1,2027-01-28
+CI,2026-12-24,REVERSAL,TURNED,25.6,264.71,47.4,25.2,1.38,True,0.7,-5.9,False,False,0.13,596,Health Care,Health Care Services,1,7,18.1,-2.3,48.0,-0.6,2027-02-04
+SLB,2026-12-24,REVERSAL,TURNED,24.5,47.03,51.4,27.9,0.301,True,1.1,-3.3,False,False,0.64,477,Energy,Oil & Gas Equipment & Services,2,3,7.2,1.6,,,2027-01-22
+XOM,2026-12-24,REVERSAL,TURNED,24.3,160.16,52.2,25.8,0.919,True,1.5,-3.3,True,False,0.67,2206,Energy,Integrated Oil & Gas,2,3,7.2,1.6,,,2027-01-29
+JPM,2026-12-24,REVERSAL,TURNED,22.9,311.5,48.7,26.0,1.632,True,0.6,-4.0,False,False,0.56,2573,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-14
+BA,2026-12-24,REVERSAL,TURNED,21.4,162.22,48.7,29.6,1.005,True,0.0,-4.3,False,False,0.39,1252,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-01-26
+WDAY,2026-12-24,REVERSAL,TURNED,20.8,167.04,43.5,31.2,0.666,True,-1.0,-9.0,True,False,0.13,390,Information Technology,Application Software,6,2,-0.9,9.0,22.0,11.0,
+CVX,2026-12-24,REVERSAL,TURNED,20.4,209.73,53.8,27.7,1.002,True,1.5,-1.8,True,False,0.81,1651,Energy,Integrated Oil & Gas,2,3,7.2,1.6,,,2027-01-29
+HAL,2026-12-24,REVERSAL,TURNED,20.4,31.01,53.1,31.6,0.262,True,2.3,-2.8,False,False,0.95,332,Energy,Oil & Gas Equipment & Services,2,3,7.2,1.6,,,2027-01-20
+DVN,2026-12-24,REVERSAL,TURNED,20.2,43.59,55.5,30.9,0.388,True,3.2,-2.3,False,False,0.24,551,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,2027-02-16
+C,2026-12-24,REVERSAL,TURNED,20.1,112.22,47.7,29.3,0.6,True,0.1,-4.2,False,False,0.28,1324,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-14
+COP,2026-12-24,REVERSAL,TURNED,19.4,136.24,54.7,29.3,0.77,True,2.0,-1.3,True,False,0.38,909,Energy,Oil & Gas Exploration & Production,2,3,7.2,1.6,44.0,0.2,2027-02-04
+BAC,2026-12-24,REVERSAL,TURNED,18.0,47.45,51.9,29.0,0.344,True,1.9,-2.1,False,False,0.44,2099,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-15
+ELV,2026-12-24,REVERSAL,TURNED,18.0,387.53,51.9,32.2,2.928,True,2.5,-3.8,True,False,0.31,617,Health Care,Managed Health Care,1,7,18.1,-2.3,62.0,-6.3,2027-01-27
+WFC,2026-12-24,REVERSAL,TURNED,18.0,79.84,52.5,29.1,0.456,True,1.6,-1.8,False,False,0.36,1066,Financials,Diversified Banks,4,9,-0.1,-5.1,88.0,-16.8,2027-01-14
+STT,2026-12-24,REVERSAL,TURNED,15.8,158.82,48.3,31.6,0.614,True,0.1,-3.3,False,False,0.41,297,Financials,Asset Management & Custody Banks,4,9,-0.1,-5.1,50.0,-1.4,2027-01-15
+LEN,2026-12-24,REVERSAL,WATCH,36.6,63.16,24.9,23.3,-1.179,True,-14.0,-20.9,False,False,0.29,421,Consumer Discretionary,Homebuilding,7,10,-4.9,-5.1,98.0,-29.1,
+GL,2026-12-24,REVERSAL,WATCH,27.9,142.88,36.2,22.1,-0.215,True,-3.2,-7.9,False,False,0.73,105,Financials,Life & Health Insurance,4,9,-0.1,-5.1,64.0,-7.6,2027-02-03
+NVR,2026-12-24,REVERSAL,WATCH,26.3,4857.21,30.7,27.6,-37.861,True,-8.5,-14.5,False,False,0.49,207,Consumer Discretionary,Homebuilding,7,10,-4.9,-5.1,98.0,-29.1,2027-01-27
+PFE,2026-12-24,REVERSAL,WATCH,23.8,26.71,41.9,25.2,-0.094,True,-3.0,-6.2,True,False,0.97,1046,Health Care,Pharmaceuticals,1,7,18.1,-2.3,34.0,5.5,2027-02-02
+HRL,2026-12-24,REVERSAL,WATCH,23.6,18.73,37.6,27.7,-0.046,True,-4.4,-10.4,False,False,0.96,152,Consumer Staples,Packaged Foods & Meats,5,11,-0.3,-5.3,58.0,-5.2,
+BMY,2026-12-24,REVERSAL,WATCH,21.9,56.53,41.6,28.4,-0.252,True,-4.3,-6.6,False,False,0.97,914,Health Care,Pharmaceuticals,1,7,18.1,-2.3,34.0,5.5,2027-02-04
+GIS,2026-12-24,REVERSAL,WATCH,20.2,30.93,40.1,28.7,-0.107,True,-3.4,-7.5,False,False,0.28,344,Consumer Staples,Packaged Foods & Meats,5,11,-0.3,-5.3,58.0,-5.2,
+AFL,2026-12-24,REVERSAL,WATCH,20.0,116.3,41.3,25.8,-0.324,True,-2.5,-4.5,False,False,0.98,285,Financials,Life & Health Insurance,4,9,-0.1,-5.1,64.0,-7.6,2027-02-03
+FISV,2026-12-24,REVERSAL,WATCH,20.0,50.65,44.5,30.3,-0.001,True,-2.5,-6.5,False,False,0.54,352,Financials,Transaction & Payment Processing Services,4,9,-0.1,-5.1,16.0,12.7,2027-02-09
+DHI,2026-12-24,REVERSAL,WATCH,19.4,131.49,36.2,29.8,-1.313,True,-6.8,-8.9,False,False,0.12,349,Consumer Discretionary,Homebuilding,7,10,-4.9,-5.1,98.0,-29.1,2027-01-19
+EBAY,2026-12-24,REVERSAL,WATCH,19.4,98.54,35.0,32.4,-0.285,True,-5.6,-13.3,False,False,0.64,568,Consumer Discretionary,Broadline Retail,7,10,-4.9,-5.1,,,
+OTIS,2026-12-24,REVERSAL,WATCH,19.3,71.34,42.9,27.0,-0.196,True,-2.8,-4.6,False,False,0.75,269,Industrials,Industrial Machinery & Supplies & Components,8,4,-5.3,1.1,60.0,-5.9,2027-01-27
+ADSK,2026-12-24,REVERSAL,WATCH,18.6,218.67,38.5,31.2,-1.072,True,-5.2,-10.4,False,False,0.21,440,Information Technology,Application Software,6,2,-0.9,9.0,22.0,11.0,
+TROW,2026-12-24,REVERSAL,WATCH,18.5,95.12,40.4,29.7,-0.055,True,-2.7,-6.4,False,False,0.6,183,Financials,Asset Management & Custody Banks,4,9,-0.1,-5.1,50.0,-1.4,2027-02-03
+CF,2026-12-24,REVERSAL,WATCH,18.2,110.72,44.0,29.9,-0.081,True,-2.5,-5.1,False,False,0.34,232,Materials,Fertilizers & Agricultural Chemicals,10,8,-8.5,-3.7,,,
+PPL,2026-12-24,REVERSAL,WATCH,17.6,33.46,44.4,26.9,-0.026,True,-1.3,-3.1,False,False,0.35,346,Utilities,Electric Utilities,11,6,-9.6,-1.5,66.0,-8.7,
+AMCR,2026-12-24,REVERSAL,WATCH,16.4,41.39,41.6,30.2,-0.158,True,-3.3,-5.5,False,False,0.17,156,Materials,Paper & Plastic Packaging Products & Materials,10,8,-8.5,-3.7,72.0,-9.2,2027-02-02
+APD,2026-12-24,REVERSAL,WATCH,16.2,296.16,45.7,29.4,-0.656,True,-2.1,-3.2,True,False,0.72,308,Materials,Industrial Gases,10,8,-8.5,-3.7,,,2027-01-29
+JKHY,2026-12-24,REVERSAL,WATCH,15.3,158.8,47.4,32.5,-0.333,True,-2.0,-3.8,True,False,0.9,186,Financials,Transaction & Payment Processing Services,4,9,-0.1,-5.1,16.0,12.7,2027-02-02
+PHM,2026-12-24,REVERSAL,WATCH,14.5,113.93,37.1,32.6,-1.095,True,-6.2,-7.6,False,False,0.33,249,Consumer Discretionary,Homebuilding,7,10,-4.9,-5.1,98.0,-29.1,2027-01-28
+GPC,2026-12-24,REVERSAL,WATCH,13.6,119.51,49.2,32.9,-0.052,True,-0.5,-1.9,True,False,0.5,167,Consumer Discretionary,Distributors,7,10,-4.9,-5.1,,,2027-02-16
+PKG,2026-12-24,REVERSAL,WATCH,12.6,232.89,41.8,32.0,-0.923,True,-2.7,-4.6,True,False,0.08,183,Materials,Paper & Plastic Packaging Products & Materials,10,8,-8.5,-3.7,72.0,-9.2,2027-01-26
+GILD,2026-12-24,REVERSAL,WATCH,11.9,163.33,49.4,31.8,-0.552,True,-1.4,-1.0,True,False,0.46,1322,Health Care,Biotechnology,1,7,18.1,-2.3,2.0,50.5,2027-02-09
+TRV,2026-12-24,REVERSAL,WATCH,11.3,385.98,47.3,32.0,-0.692,True,-1.3,-2.1,True,False,0.81,621,Financials,Property & Casualty Insurance,4,9,-0.1,-5.1,42.0,1.5,2027-01-21
+TJX,2026-12-24,MOMENTUM,TRIGGERED,24.3,139.58,52.7,47.1,0.221,True,1.2,0.2,False,False,0.77,967,Consumer Discretionary,Apparel Retail,7,10,-4.9,-5.1,,,
+APH,2026-12-24,MOMENTUM,TRIGGERED,24.2,78.47,52.8,45.3,0.465,True,1.7,1.5,True,False,0.69,1160,Information Technology,Electronic Components,6,2,-0.9,9.0,,,2027-01-27
+HSIC,2026-12-24,MOMENTUM,TRIGGERED,23.0,86.53,54.0,45.7,0.15,True,1.3,1.1,True,False,0.46,115,Health Care,Health Care Distributors,1,7,18.1,-2.3,12.0,18.0,
+JCI,2026-12-24,MOMENTUM,TRIGGERED,22.7,142.37,54.3,47.1,0.903,True,2.2,0.6,True,False,0.64,617,Industrials,Building Products,8,4,-5.3,1.1,80.0,-11.7,2027-02-03
+HUBB,2026-12-24,MOMENTUM,TRIGGERED,22.2,444.82,54.8,44.9,1.984,True,2.2,2.0,False,False,0.6,205,Industrials,Industrial Machinery & Supplies & Components,8,4,-5.3,1.1,60.0,-5.9,2027-02-02
+PODD,2026-12-24,MOMENTUM,TRIGGERED,22.0,143.9,55.0,47.8,0.995,True,4.4,0.6,False,False,0.39,189,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,
+DASH,2026-12-24,MOMENTUM,TRIGGERED,21.9,177.34,55.1,44.4,1.087,True,3.0,1.5,False,False,0.25,657,Consumer Discretionary,Specialized Consumer Services,7,10,-4.9,-5.1,,,
+EMR,2026-12-24,MOMENTUM,TRIGGERED,21.9,164.39,55.1,46.2,0.727,True,1.8,1.4,True,False,0.73,494,Industrials,Electrical Components & Equipment,8,4,-5.3,1.1,86.0,-16.0,2027-02-02
+TSLA,2026-12-24,MOMENTUM,TRIGGERED,21.7,393.52,55.3,44.5,2.654,True,2.1,2.8,True,False,0.73,13000,Consumer Discretionary,Automobile Manufacturers,7,10,-4.9,-5.1,,,2027-01-27
+AME,2026-12-24,MOMENTUM,TRIGGERED,21.4,241.45,55.6,46.8,1.29,True,2.4,1.6,True,False,0.87,318,Industrials,Electrical Components & Equipment,8,4,-5.3,1.1,86.0,-16.0,2027-02-02
+PH,2026-12-24,MOMENTUM,TRIGGERED,21.2,955.7,55.8,44.6,2.195,True,1.6,2.6,True,False,0.5,552,Industrials,Industrial Machinery & Supplies & Components,8,4,-5.3,1.1,60.0,-5.9,2027-02-04
+BAX,2026-12-24,MOMENTUM,TRIGGERED,20.7,26.43,56.3,47.0,0.035,True,1.6,2.8,True,False,0.17,129,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-02-11
+RMD,2026-12-24,MOMENTUM,TRIGGERED,20.3,243.21,56.7,49.0,0.499,True,2.0,1.4,True,False,0.26,247,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-02-04
+ABBV,2026-12-24,MOMENTUM,TRIGGERED,20.1,292.62,56.9,45.5,0.235,True,1.5,1.2,True,False,0.03,1668,Health Care,Biotechnology,1,7,18.1,-2.3,2.0,50.5,2027-02-03
+DLR,2026-12-24,MOMENTUM,TRIGGERED,20.0,174.65,57.0,49.3,1.411,True,4.1,1.6,False,False,0.74,434,Real Estate,Data Center REITs,9,5,-5.4,0.9,,,2027-02-04
+ON,2026-12-24,MOMENTUM,TRIGGERED,19.7,68.99,52.3,47.7,0.805,False,3.2,0.1,False,False,0.73,586,Information Technology,Semiconductors,6,2,-0.9,9.0,92.0,-19.9,2027-02-08
+SPGI,2026-12-24,MOMENTUM,TRIGGERED,19.6,470.15,57.4,44.7,0.619,True,1.6,2.6,True,False,0.22,724,Financials,Financial Exchanges & Data,4,9,-0.1,-5.1,8.0,23.1,2027-02-09
+RVTY,2026-12-24,MOMENTUM,TRIGGERED,19.5,158.55,57.5,55.0,0.785,True,2.8,2.3,True,False,0.1,149,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-02-01
+ABT,2026-12-24,MOMENTUM,TRIGGERED,19.3,108.03,57.7,46.4,0.362,True,2.7,2.0,True,False,0.46,737,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-01-28
+MCHP,2026-12-24,MOMENTUM,TRIGGERED,19.0,67.3,58.0,46.4,1.24,True,8.5,2.9,False,False,0.76,1001,Information Technology,Semiconductors,6,2,-0.9,9.0,92.0,-19.9,2027-02-04
+CMS,2026-12-24,MOMENTUM,TRIGGERED,18.9,70.95,58.1,37.6,0.004,True,1.2,1.9,True,False,0.32,229,Utilities,Multi-Utilities,11,6,-9.6,-1.5,76.0,-10.9,2027-02-04
+KEYS,2026-12-24,MOMENTUM,TRIGGERED,18.8,307.63,50.8,50.8,1.945,False,1.2,1.4,False,True,0.6,444,Information Technology,Electronic Equipment & Instruments,6,2,-0.9,9.0,20.0,11.4,
+ISRG,2026-12-24,MOMENTUM,TRIGGERED,18.1,438.28,58.9,44.1,3.799,True,4.7,1.7,True,False,0.44,922,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-01-28
+TXN,2026-12-24,MOMENTUM,TRIGGERED,18.1,293.69,53.9,47.3,2.58,False,3.7,2.0,True,False,0.71,2135,Information Technology,Semiconductors,6,2,-0.9,9.0,92.0,-19.9,2027-01-26
+CTAS,2026-12-24,MOMENTUM,TRIGGERED,17.9,228.32,59.1,44.8,0.415,True,2.4,2.8,True,False,0.52,508,Industrials,Diversified Support Services,8,4,-5.3,1.1,,,
+DG,2026-12-24,MOMENTUM,TRIGGERED,17.2,139.51,54.8,53.1,0.112,False,1.3,2.9,True,False,0.01,392,Consumer Staples,Consumer Staples Merchandise Retail,5,11,-0.3,-5.3,24.0,10.0,
+GEV,2026-12-24,MOMENTUM,TRIGGERED,17.0,813.74,55.0,50.0,13.026,False,5.7,1.3,False,False,0.76,2445,Industrials,Heavy Electrical Equipment,8,4,-5.3,1.1,,,2027-01-27
+ILMN,2026-12-24,MOMENTUM,TRIGGERED,13.9,232.75,58.1,55.8,3.705,False,7.1,2.2,True,False,0.5,292,Health Care,Life Sciences Tools & Services,1,7,18.1,-2.3,6.0,33.9,2027-02-04
+ORCL,2026-12-24,MOMENTUM,TRIGGERED,13.8,120.04,58.2,53.1,2.798,False,11.1,2.7,False,False,0.62,3975,Information Technology,Application Software,6,2,-0.9,9.0,22.0,11.0,
+AMGN,2026-12-24,SQUEEZE,WATCH,19.2,476.44,56.1,50.0,-1.18,True,0.5,3.4,True,False,0.11,1323,Health Care,Biotechnology,1,7,18.1,-2.3,2.0,50.5,2027-02-02
+EW,2026-12-24,SQUEEZE,WATCH,19.2,106.12,57.6,56.2,-0.415,True,0.2,5.0,True,False,0.01,403,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-02-09
+PTC,2026-12-24,SQUEEZE,WATCH,19.2,196.94,62.1,56.3,-0.321,True,0.2,0.7,True,False,0.02,256,Information Technology,Application Software,6,2,-0.9,9.0,22.0,11.0,2027-02-03
+HONA,2026-12-24,SQUEEZE,WATCH,19.1,174.0,59.9,53.4,0.764,True,3.8,6.4,,False,,607,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-01-27
+RKT,2026-12-24,SQUEEZE,WATCH,18.4,15.64,57.8,55.1,-0.056,True,2.0,11.8,True,False,0.08,799,Financials,Commercial & Residential Mortgage Finance,4,9,-0.1,-5.1,,,
+ADP,2026-12-24,SQUEEZE,WATCH,17.6,317.59,59.6,47.3,-0.411,True,1.6,4.3,True,False,0.12,702,Industrials,Human Resource & Employment Services,8,4,-5.3,1.1,,,2027-01-27
+COR,2026-12-24,SQUEEZE,WATCH,17.6,363.28,61.0,49.0,-0.015,True,2.3,4.7,True,False,0.11,502,Health Care,Health Care Distributors,1,7,18.1,-2.3,12.0,18.0,2027-02-03
+YUM,2026-12-24,SQUEEZE,WATCH,17.6,167.88,57.4,45.7,-0.65,True,0.8,4.4,True,False,0.15,317,Consumer Discretionary,Restaurants,7,10,-4.9,-5.1,28.0,8.0,2027-02-03
+CME,2026-12-24,SQUEEZE,WATCH,16.8,321.96,61.9,44.0,-0.131,True,1.8,4.3,True,False,0.08,610,Financials,Financial Exchanges & Data,4,9,-0.1,-5.1,8.0,23.1,2027-02-03
+LH,2026-12-24,SQUEEZE,WATCH,16.8,381.27,59.5,57.0,-1.11,True,0.7,4.7,True,False,0.04,238,Health Care,Health Care Services,1,7,18.1,-2.3,48.0,-0.6,2027-02-16
+DGX,2026-12-24,SQUEEZE,WATCH,16.0,271.21,60.8,57.1,-0.313,True,1.3,5.0,True,False,0.2,250,Health Care,Health Care Services,1,7,18.1,-2.3,48.0,-0.6,2027-02-09
+MLM,2026-12-24,SQUEEZE,WATCH,15.2,566.03,61.4,50.2,0.601,True,3.2,6.7,True,False,0.48,485,Materials,Construction Materials,10,8,-8.5,-3.7,,,2027-02-10
+TSN,2026-12-24,SQUEEZE,WATCH,15.2,63.68,60.1,51.9,-0.215,True,1.3,5.6,True,False,0.06,237,Consumer Staples,Packaged Foods & Meats,5,11,-0.3,-5.3,58.0,-5.2,2027-02-01
+MCD,2026-12-24,SQUEEZE,WATCH,14.4,287.03,62.8,53.5,-0.5,True,1.8,6.1,True,False,0.29,1142,Consumer Discretionary,Restaurants,7,10,-4.9,-5.1,28.0,8.0,2027-02-10
+CHRW,2026-12-24,SQUEEZE,WATCH,13.7,147.33,57.7,46.5,0.242,True,2.2,6.3,False,False,0.51,295,Industrials,Air Freight & Logistics,8,4,-5.3,1.1,46.0,-0.3,2027-01-27
+EIX,2026-12-24,SQUEEZE,WATCH,12.9,64.84,62.4,52.2,0.013,True,2.3,6.0,False,False,0.39,212,Utilities,Electric Utilities,11,6,-9.6,-1.5,66.0,-8.7,
+O,2026-12-24,SQUEEZE,WATCH,12.1,59.93,59.5,44.6,-0.017,True,1.4,3.1,True,False,0.24,349,Real Estate,Retail REITs,9,5,-5.4,0.9,70.0,-8.9,
+MA,2026-12-24,SQUEEZE,WATCH,11.5,685.49,65.2,44.3,0.935,True,3.2,5.6,True,False,0.1,1900,Financials,Transaction & Payment Processing Services,4,9,-0.1,-5.1,16.0,12.7,2027-02-04
+ICE,2026-12-24,SQUEEZE,WATCH,11.3,181.88,62.4,47.4,-0.087,True,2.1,5.6,True,False,0.06,615,Financials,Financial Exchanges & Data,4,9,-0.1,-5.1,8.0,23.1,2027-02-04
+IDXX,2026-12-24,SQUEEZE,WATCH,11.3,732.14,65.1,53.8,-1.304,True,2.6,9.4,True,False,0.04,363,Health Care,Health Care Equipment,1,7,18.1,-2.3,18.0,12.2,2027-02-01
+LHX,2026-12-24,SQUEEZE,WATCH,10.5,274.75,62.0,42.7,1.107,True,3.2,4.7,False,False,0.12,308,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-02-04
+PG,2026-12-24,SQUEEZE,WATCH,9.7,176.49,63.4,52.7,-0.313,True,1.4,4.7,True,False,0.01,1547,Consumer Staples,Personal Care Products,5,11,-0.3,-5.3,,,2027-01-28
+REGN,2026-12-24,SQUEEZE,WATCH,9.7,1049.51,66.5,60.5,-3.807,True,2.6,11.2,True,False,0.0,829,Health Care,Biotechnology,1,7,18.1,-2.3,2.0,50.5,2027-01-29
+GD,2026-12-24,SQUEEZE,WATCH,8.9,381.32,62.8,44.4,0.646,True,2.6,5.3,True,False,0.3,396,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-01-27
+MRSH,2026-12-24,SQUEEZE,WATCH,8.9,214.29,60.4,45.8,-0.369,True,1.4,4.2,True,False,0.12,490,Financials,Insurance Brokers,4,9,-0.1,-5.1,14.0,14.5,2027-02-04
+HUM,2026-12-24,SQUEEZE,WATCH,8.1,435.11,56.3,50.7,1.421,True,2.8,3.6,True,False,0.17,550,Health Care,Managed Health Care,1,7,18.1,-2.3,62.0,-6.3,2027-02-10
+MSI,2026-12-24,SQUEEZE,WATCH,8.1,568.7,68.4,55.3,-0.2,True,2.7,8.8,True,False,0.33,611,Information Technology,Communications Equipment,6,2,-0.9,9.0,36.0,4.7,2027-02-10
+VMRK,2026-12-24,SQUEEZE,WATCH,7.5,68.72,71.4,54.9,0.155,True,4.1,6.7,True,False,0.03,344,Real Estate,Multi-Family Residential REITs,9,5,-5.4,0.9,68.0,-8.8,2027-02-04
+CBRE,2026-12-24,SQUEEZE,WATCH,7.3,139.8,59.5,45.2,0.393,True,2.9,4.7,True,False,0.38,268,Real Estate,Real Estate Services,9,5,-5.4,0.9,,,2027-02-11
+LMT,2026-12-24,SQUEEZE,WATCH,7.3,624.79,60.2,41.5,0.73,True,2.6,4.7,True,False,0.24,638,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-02-04
+HII,2026-12-24,SQUEEZE,WATCH,6.5,322.18,64.4,43.8,1.256,True,4.6,8.2,True,False,0.17,113,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-02-04
+VTR,2026-12-24,SQUEEZE,WATCH,6.0,93.13,67.9,50.4,0.339,True,4.2,5.9,True,False,0.32,312,Real Estate,Health Care REITs,9,5,-5.4,0.9,,,2027-02-04
+WTW,2026-12-24,SQUEEZE,WATCH,4.9,355.69,60.6,49.6,-0.456,True,1.5,5.5,True,False,0.27,210,Financials,Insurance Brokers,4,9,-0.1,-5.1,14.0,14.5,2027-02-02
+DPZ,2026-12-24,SQUEEZE,WATCH,4.1,378.61,71.2,61.0,0.067,True,4.7,10.9,True,False,0.05,216,Consumer Discretionary,Restaurants,7,10,-4.9,-5.1,28.0,8.0,
+MCK,2026-12-24,SQUEEZE,WATCH,4.1,1092.86,61.1,42.0,0.97,True,2.6,4.1,True,False,0.19,724,Health Care,Health Care Distributors,1,7,18.1,-2.3,12.0,18.0,2027-02-03
+RTX,2026-12-24,SQUEEZE,WATCH,4.1,211.38,65.4,44.4,0.612,True,3.9,6.5,True,False,0.14,783,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-01-26
+GEN,2026-12-24,SQUEEZE,WATCH,3.3,32.82,63.1,49.9,-0.006,True,4.1,11.6,True,False,0.23,297,Information Technology,Systems Software,6,2,-0.9,9.0,10.0,21.2,2027-02-04
+CDW,2026-12-24,SQUEEZE,WATCH,2.5,188.06,62.6,53.0,0.569,True,5.4,11.6,True,False,0.4,230,Information Technology,Technology Distributors,6,2,-0.9,9.0,,,2027-02-03
+NOC,2026-12-24,SQUEEZE,WATCH,2.5,582.24,61.5,43.4,0.358,True,2.5,5.6,True,False,0.33,436,Industrials,Aerospace & Defense,8,4,-5.3,1.1,56.0,-4.3,2027-01-26
+VRSK,2026-12-24,SQUEEZE,WATCH,1.7,215.45,63.7,51.6,0.318,True,4.2,6.7,True,False,0.15,398,Industrials,Research & Consulting Services,8,4,-5.3,1.1,,,
+VRSN,2026-12-24,SQUEEZE,WATCH,0.2,342.37,66.0,53.0,0.794,True,4.0,8.1,True,False,0.49,323,Information Technology,Internet Services & Infrastructure,6,2,-0.9,9.0,,,2027-02-04
+ALGN,2026-12-24,AVOID,drift,0.0,147.23,43.3,34.0,-0.105,True,-2.2,-5.4,False,False,0.18,112,Health Care,Health Care Supplies,1,7,18.1,-2.3,,,
+CARR,2026-12-24,AVOID,drift,0.0,50.98,45.9,35.5,-0.044,True,-2.0,-4.3,False,False,0.46,436,Industrials,Building Products,8,4,-5.3,1.1,80.0,-11.7,
+CVS,2026-12-24,AVOID,drift,0.0,80.43,45.8,33.0,0.118,True,-1.0,-5.5,False,False,0.41,864,Health Care,Health Care Services,1,7,18.1,-2.3,48.0,-0.6,
+EXPE,2026-12-24,AVOID,drift,0.0,235.88,42.8,37.4,-0.159,True,-3.6,-9.2,False,False,0.33,317,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",7,10,-4.9,-5.1,54.0,-3.7,
+IFF,2026-12-24,AVOID,drift,0.0,78.81,40.1,33.9,-0.154,True,-3.1,-6.7,False,False,0.14,148,Materials,Specialty Chemicals,10,8,-8.5,-3.7,78.0,-11.5,
+IT,2026-12-24,AVOID,drift,0.0,175.25,44.8,36.5,0.042,True,-2.2,-9.3,True,False,0.1,147,Information Technology,IT Consulting & Other Services,6,2,-0.9,9.0,4.0,37.1,
+NKE,2026-12-24,AVOID,drift,0.0,33.29,43.8,34.6,-0.065,True,-2.9,-7.4,False,False,0.7,854,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",7,10,-4.9,-5.1,90.0,-17.6,
+TT,2026-12-24,AVOID,drift,0.0,397.33,44.9,39.3,0.386,True,-1.7,-4.7,False,False,0.48,575,Industrials,Building Products,8,4,-5.3,1.1,80.0,-11.7,
+XYZ,2026-12-24,AVOID,drift,0.0,74.35,45.7,40.6,0.012,True,-1.7,-4.3,False,False,0.05,417,Financials,Transaction & Payment Processing Services,4,9,-0.1,-5.1,16.0,12.7,
