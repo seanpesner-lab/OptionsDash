@@ -204,3 +204,7 @@ picked_on,ticker,exit_date,reason,stock_close,option_mid
 2026-12-15,VZ,2026-12-30,momentum,51.23,
 2026-12-21,T,2026-12-30,momentum,24.21,1.04
 2026-12-21,VMRK,2026-12-30,momentum,67.02,
+2026-12-03,BG,2026-12-31,time,91.16,1.07
+2026-12-03,TPL,2026-12-31,time,275.18,
+2026-12-08,LII,2026-12-31,stop,332.64,
+2026-12-14,DPZ,2026-12-31,momentum,378.11,
